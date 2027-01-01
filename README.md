@@ -1,25 +1,28 @@
 # jrdf - Just rename the damn files
 
-Utility that changes the Movies/Shows filenames in the Jellyfin structure
+Utility that renames the Movies/Shows filenames using Jellyfin's structure.
 
 # Install
 
-Suggested
+Suggested:
 
 ```bash
 uv tool install jrdf
 ```
-or
+
+or from source:
 
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/SimoneFelici/jrdf
+cd jrdf
+uv tool install .
 ```
 
 # Usage
 
 ```bash
 jrdf -h
-````
+```
 
 ## Movies
 
